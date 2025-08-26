@@ -1,0 +1,50 @@
+{
+    "manifestVersion": 1,
+    "id": "sids-second-extension",
+    "publisher": "Siddharth-01",
+    "version": "1.0.0",
+    "name": "Siddharth's Extension",
+    "description": "A sample Visual Studio Services extension created by the August Emperor for furthering his objectives",
+    "public": true,
+    "categories": ["Azure Boards"],
+    "targets": [
+        {
+            "id": "Microsoft.VisualStudio.Services"
+        }
+    ],
+    "contributions": [
+        {
+            "id": "my-hub",
+            "type": "ms.vss-web.work-item-form-notifications",
+            "targets": [
+                "ms.vss-code-web.work-item-form"
+            ],
+            "properties": {
+                "name": "My Hub",
+                "uri": "my-hub.html"
+            }
+        }
+    ],
+    "scope": ["vso.work",
+    "vso.work_write"],
+    "files": [
+        {
+            "path": "my-hub.html",
+            "addressable": true
+        },
+        {
+            "path": "node_modules/azure-devops-extension-sdk",
+            "addressable": true,
+            "packagePath": "lib"
+        }
+    ],
+    
+    "icons": {
+                "default": "images/Icon-icon.png"
+             },
+    "content": {
+        "details":{
+            "path":"overview.md"
+        }
+    }
+}
